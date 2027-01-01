@@ -43,3 +43,15 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Local audit/experiment artifacts
+audit_*.txt
+original_progres.dart
+test_tutorial.dart
+
+# Generated test outputs
+test/_screenshots/
+test/_marker.txt
+
+# Local tooling
+.claude/

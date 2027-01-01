@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1053196244520",
+    "project_id": "hi-kata",
+    "storage_bucket": "hi-kata.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1053196244520:android:76229f24c2398cbab1871d",
+        "android_client_info": {
+          "package_name": "com.zacth.hikata"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDhX03gD6dpvydf5fMJFkm7AvA6NbXJWhg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

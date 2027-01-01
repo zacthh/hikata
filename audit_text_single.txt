@@ -1,0 +1,7 @@
+﻿
+Path                                                       LineNumber Line                                             
+----                                                       ---------- ----                                             
+D:\flutterprojectjaka\hikata\lib\screen\layar_progres.dart        338                           label: const Text('T...
+D:\flutterprojectjaka\hikata\lib\screen\layar_progres.dart        348                           label: const Text('T...
+
+
